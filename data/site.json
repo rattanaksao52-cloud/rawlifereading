@@ -1,0 +1,189 @@
+{
+  "updatedAt": "2026-11-28T02:21:32.534Z",
+  "siteContent": {
+    "tagline": "Real Stories About Real Lives",
+    "announcement": "",
+    "whosEnabled": false,
+    "whosSiteKey": "",
+    "whosStyle": "dynamic",
+    "whosBadgeHex": "ec5725ffffff",
+    "hiddenArchiveSlugs": [],
+    "deletedArchiveSlugs": []
+  },
+  "sponsorAds": {
+    "siteId": "1109325",
+    "enabled": true
+  },
+  "adPlacements": [
+    {
+      "ctaText": "Explore",
+      "widgetId": "top-banner",
+      "targetTopic": "Mysteries",
+      "slotKey": "top_ad",
+      "paragraphAfter": 0,
+      "updatedAt": {
+        "type": "firestore/timestamp/1.0",
+        "seconds": 1795802023,
+        "nanoseconds": 193000000
+      },
+      "label": "Top Ad (Above Article Title)",
+      "targetUrl": "#advertise-with-us",
+      "headline": "Recommended Editorial Placement · Top Banner",
+      "enabled": true,
+      "placement": "top_ad"
+    },
+    {
+      "label": "Before Content (Below Author Row)",
+      "headline": "Pre-Article Native Spotlight · Before Story Body",
+      "slotKey": "before_content",
+      "targetTopic": "Mysteries",
+      "enabled": true,
+      "ctaText": "Learn More",
+      "placement": "before_content",
+      "targetUrl": "#advertise-with-us",
+      "paragraphAfter": 0,
+      "widgetId": "before-content",
+      "updatedAt": {
+        "type": "firestore/timestamp/1.0",
+        "seconds": 1795802023,
+        "nanoseconds": 193000000
+      }
+    },
+    {
+      "ctaText": "Discover More",
+      "label": "In-Content Slot 1 (After Paragraph 2)",
+      "widgetId": "2073596",
+      "placement": "in_content",
+      "headline": "MGID Native In-Content Unit · Slot 1",
+      "slotKey": "in_content_1",
+      "updatedAt": {
+        "type": "firestore/timestamp/1.0",
+        "seconds": 1795802023,
+        "nanoseconds": 193000000
+      },
+      "targetTopic": "Mysteries",
+      "targetUrl": "#advertise-with-us",
+      "enabled": true,
+      "paragraphAfter": 2
+    },
+    {
+      "targetUrl": "#advertise-with-us",
+      "updatedAt": {
+        "type": "firestore/timestamp/1.0",
+        "seconds": 1795802023,
+        "nanoseconds": 193000000
+      },
+      "paragraphAfter": 5,
+      "headline": "MGID Native In-Content Unit · Slot 2",
+      "label": "In-Content Slot 2 (After Paragraph 5)",
+      "placement": "in_content",
+      "ctaText": "Discover More",
+      "targetTopic": "Mysteries",
+      "enabled": true,
+      "widgetId": "2073597",
+      "slotKey": "in_content_2"
+    },
+    {
+      "ctaText": "Discover More",
+      "paragraphAfter": 11,
+      "widgetId": "2073599",
+      "slotKey": "in_content_3",
+      "targetTopic": "Mysteries",
+      "targetUrl": "#advertise-with-us",
+      "updatedAt": {
+        "type": "firestore/timestamp/1.0",
+        "seconds": 1795802023,
+        "nanoseconds": 193000000
+      },
+      "headline": "MGID Native In-Content Unit · Slot 3",
+      "label": "In-Content Slot 3 (After Paragraph 11)",
+      "enabled": true,
+      "placement": "in_content"
+    },
+    {
+      "placement": "in_content",
+      "ctaText": "Discover More",
+      "targetTopic": "Mysteries",
+      "headline": "MGID Native In-Content Unit · Slot 4",
+      "updatedAt": {
+        "type": "firestore/timestamp/1.0",
+        "seconds": 1795802023,
+        "nanoseconds": 193000000
+      },
+      "targetUrl": "#advertise-with-us",
+      "label": "In-Content Slot 4 (After Paragraph 17)",
+      "slotKey": "in_content_4",
+      "widgetId": "2073600",
+      "paragraphAfter": 17,
+      "enabled": true
+    },
+    {
+      "headline": "MGID End-of-Article Recommendations · Widget 2073625",
+      "enabled": true,
+      "updatedAt": {
+        "type": "firestore/timestamp/1.0",
+        "seconds": 1795802023,
+        "nanoseconds": 193000000
+      },
+      "targetUrl": "#stories",
+      "label": "After Content (End of Article Body)",
+      "paragraphAfter": 0,
+      "slotKey": "after_content",
+      "targetTopic": "Mysteries",
+      "placement": "after_content",
+      "ctaText": "View Stories",
+      "widgetId": "2073625"
+    },
+    {
+      "updatedAt": {
+        "type": "firestore/timestamp/1.0",
+        "seconds": 1795802023,
+        "nanoseconds": 193000000
+      },
+      "paragraphAfter": 0,
+      "ctaText": "Learn More",
+      "targetUrl": "#advertise-with-us",
+      "label": "Sidebar Ad 1 (Between Top News & Popular)",
+      "headline": "Sidebar Display Unit · 300×250 Position 1",
+      "placement": "sidebar_1",
+      "targetTopic": "Mysteries",
+      "slotKey": "sidebar_1",
+      "widgetId": "sidebar-1",
+      "enabled": true
+    },
+    {
+      "widgetId": "sidebar-2",
+      "paragraphAfter": 0,
+      "targetTopic": "Mysteries",
+      "label": "Sidebar Ad 2 (Below Popular Stories)",
+      "ctaText": "Learn More",
+      "targetUrl": "#advertise-with-us",
+      "enabled": true,
+      "updatedAt": {
+        "type": "firestore/timestamp/1.0",
+        "seconds": 1795802023,
+        "nanoseconds": 193000000
+      },
+      "slotKey": "sidebar_2",
+      "headline": "Sidebar Display Unit · 300×250 Position 2",
+      "placement": "sidebar_2"
+    },
+    {
+      "placement": "bottom_sticky",
+      "ctaText": "Details",
+      "updatedAt": {
+        "type": "firestore/timestamp/1.0",
+        "seconds": 1795802023,
+        "nanoseconds": 193000000
+      },
+      "targetUrl": "#advertise-with-us",
+      "widgetId": "bottom-sticky",
+      "label": "Bottom Sticky Ad (Footer Bar)",
+      "headline": "Sticky Native Footer Slot",
+      "slotKey": "bottom_sticky",
+      "targetTopic": "Mysteries",
+      "enabled": true,
+      "paragraphAfter": 0
+    }
+  ]
+}
